@@ -3,6 +3,6 @@ on: push
 jobs:
   test:
     runs-on: ubuntu-22.04
-    steps: 
+    steps:
       - name: Demo pipeline
-        run: echo"this is demo pipeline"
+        run: echo "this is demo pipeline"
